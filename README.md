@@ -160,3 +160,9 @@ python main.py
 | [**`docs/code-walkthrough.md`**](docs/code-walkthrough.md) | File-by-file recall guide covering all 14 Python files in `Algorithms/`, plus a severity-ranked master table of known quirks and gotchas. |
 | [**`docs/experiments-and-results.md`**](docs/experiments-and-results.md) | Complete inventory of all 12 saved checkpoints (with tensor stats), visual walkthrough of all 9 training plots, and step-by-step reproduction guide. |
 | [**`archived/README.md`**](archived/README.md) | Exact byte-for-byte archive of the original repository `README.md`. |
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see [`LICENSE`](LICENSE) for details. Copying, modification, and reuse are permitted with attribution.
